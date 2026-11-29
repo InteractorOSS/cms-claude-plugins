@@ -142,6 +142,10 @@ only when it changed. Where each workspace's posts go is decided in one place,
 
 ## Changes
 
+- **1.4.0:** every new post links at least 3 related published posts of its site, and Claude
+  follows the organization's own writing rules (set in the CMS under Settings → Organization,
+  read through `whoami`), asking before anything is published or posted. Needs the CMS's
+  `writing_rules` support.
 - **1.3.0:** every post of a bound folder's site mirrored to disk in two-way sync
   (`open_mirror`, `scripts/mirror.mjs`); a posts folder per workspace (`posts_dir` in
   `folders.json`, set by asking Claude); live-sync saves into that same folder. Needs the CMS's
