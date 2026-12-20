@@ -78,11 +78,27 @@ each time, whatever the rules say.
     neighboring topics (`list_posts` with the post's `site`, status
     `published`, and a `search` for its main terms) and link at least 3 of
     them where they genuinely fit the text. Use the post's full URL or its
-    site path, with link text that says what the reader gets ("how KamAI
-    finished 31 plans in 7 weeks", not "click here" or "this post"). Then
+    site path, on a phrase that says what the reader gets ("KamAI's 31
+    plans", not "click here" or "this post"). Then
     look the other way: name the older published posts that should link to
     the new one, and where. Ask the writer before editing a published post.
     Only link posts that exist; never guess a URL.
+11. **Links blend into the text.** Internal and external links alike should
+    read as ordinary prose that happens to be clickable, never as an
+    interruption:
+    - Put the link on a short phrase the sentence already needs, usually 2–5
+      words naming what's at the other end ("Builder's launch post", "Figma's
+      help article"). Never a whole sentence or clause.
+    - Don't add words only to hold a link: no "(source)" or "([Vendr](…))"
+      after a claim, no "Read more", "Learn more", "See also", "click here",
+      "this post" or "check out".
+    - No bare URLs as link text, and no line or paragraph that is only a
+      link. A closing call to action is a normal sentence with the link on a
+      few of its words.
+    - No "Related posts" or "Further reading" lists: link related posts where
+      their topic comes up in the text.
+    - At most one link in a sentence, each page linked once, and no bold or
+      other formatting on link text.
 
 ## Fields (frontmatter)
 
@@ -130,7 +146,7 @@ a number, a decision). For example:
 > - ✓ Answer-first opening (52 words), definition in paragraph 2
 > - ✓ 4 of 5 headings are questions
 > - ✓ Meta description 148 chars; title 54 chars
-> - ✓ Links 4 related posts; 2 older posts could link back (tell me to add them)
+> - ✓ Links 4 related posts inside the text; 2 older posts could link back (tell me to add them)
 > - ✓ Humanizer pass: cut 3 "not X but Y" contrasts and a closing one-liner
 > - ⚠ 2 claims need a source: the "3× faster" figure, the Gartner stat
 > - ⚠ No quotation yet: a line from the customer would strengthen it
