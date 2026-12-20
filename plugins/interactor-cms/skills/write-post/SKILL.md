@@ -56,6 +56,25 @@ workspace lands in the wrong place, so:
 - **Say it.** Whenever you open or create a post, name the account,
   organization and site it's in.
 
+## The organization's writing rules
+
+An organization can set its own house rules for writing posts there (its
+owners and admins edit them under **Settings → Organization → Writing
+rules** in the CMS). Before you write or change a post in a session, call
+`whoami` with the folder's `workspace` once and read `writing_rules`
+(`null` means none are set). Follow them for every post in that
+organization, together with the `optimize-post` and `humanizer` skills;
+where they ask for more, they win.
+
+The rules may ask for steps around a post, such as a LinkedIn post after
+publishing, a set number of related-post links, or a byline. Do those steps
+as part of the work and say that you did. **Anything that goes out still
+needs the writer's go-ahead each time**, whatever the rules say: publishing
+(`post_workflow` publish), scheduling or posting to a social network, or
+posting through a browser. Draft it, show the writer the final text, and
+act on their yes. If the writer wants the rules changed, point them to that
+settings card: a folder or a chat can't change them.
+
 ## Bind this folder
 
 A folder is bound to one workspace, so every session started there works in
@@ -365,9 +384,13 @@ and yours stay in step) or use `edit_post_content` for a small change.
   "humanize" text the writer typed unless they ask.
 - **Write it to be found.** When you draft a new post or rewrite a large part
   of one, follow the `optimize-post` skill (answer first, question headings,
-  real evidence, title and meta description). Before any `post_workflow`
-  submit or publish, run its checklist and give the writer its short report.
-  Never invent a statistic, quote or source to satisfy it: ask the writer.
+  real evidence, links to related posts, title and meta description). Before
+  any `post_workflow` submit or publish, run its checklist and give the
+  writer its short report. Never invent a statistic, quote or source to
+  satisfy it: ask the writer.
+- **After publishing**, do what the organization's writing rules ask for
+  once a post is live (see "The organization's writing rules"), with the
+  writer's go-ahead for anything that gets posted or sent.
 - Check the sync's output after edits and translate for the writer:
   - `saved to CMS`: nothing to say; the preview already shows it.
   - `pulled a change made in the CMS`: mention it if it affects what they're
