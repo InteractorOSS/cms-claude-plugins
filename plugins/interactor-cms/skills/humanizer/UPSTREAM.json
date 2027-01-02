@@ -1,7 +1,7 @@
 {
   "repo": "blader/humanizer",
-  "commit": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
-  "version": "5.0.0",
+  "commit": "4440bf266fc1958ed52729e830c0c9139f6dbfc3",
+  "version": "5.0.2",
   "pattern_count": 26,
-  "skill_sha256": "27056f29f711f28d4f397cb2d8df448f96fac1fa52d1cf90da4feee17690ff62"
+  "skill_sha256": "9810c9786a8f326ea6808ff0340b5df9136aa4e22743483ee15291aed8cafbe6"
 }
